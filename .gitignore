@@ -30,3 +30,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+*.json
+# Oder spezifischer:
+serviceAccountKey.json
+
+auth-wavestone-firebase-adminsdk-*.json
